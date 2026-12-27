@@ -300,8 +300,8 @@
 
     document.getElementById("lessonModalBadges").innerHTML = `
       <span class="role-badge badge-${lesson.role}">${DATA.roleLabels[lesson.role]}</span>
-      <span class="role-badge" style="background:#FFE8EB;color:#4A111E">${lesson.stage}</span>
-      <span class="role-badge" style="background:#F1F5F9;color:#475569">${lesson.duration}</span>
+      <span class="role-badge" style="background:#27272F;color:#E4E4E7">${lesson.stage}</span>
+      <span class="role-badge" style="background:#1D1D24;color:#A1A1AA">${lesson.duration}</span>
     `;
     document.getElementById("lessonModalTitle").textContent = lesson.title;
 
@@ -518,7 +518,7 @@
 
     document.getElementById("labPromptText").textContent = scenario.buildPrompt(b, a, g);
     document.getElementById("labSampleContent").innerHTML = `
-      <p style="font-size:0.82rem;color:#FDA4AF;margin-bottom:0.25rem">
+      <p style="font-size:0.82rem;color:#D4D4D8;margin-bottom:0.25rem">
         <strong>Tailored Context:</strong> ${escapeHtml(b)} · <em>Goal:</em> ${escapeHtml(g)}
       </p>
       ${scenario.sample}
