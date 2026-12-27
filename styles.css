@@ -1,35 +1,35 @@
 /* ==========================================================================
-   AI for Business — Blue Theme Educational Web App Stylesheet
-   Palette: Deep Navy (#0A1931), Royal Cobalt (#1D5BFF), Cerulean (#0EA5E9),
-            Ice Blue Canvas (#F4F8FF), Crisp White (#FFFFFF)
+   AI for Business — Red Theme Educational Web App Stylesheet
+   Palette: Deep Burgundy (#2C0A12), Vibrant Crimson (#DC2626), Ruby (#E11D48),
+            Soft Rose Canvas (#FFF5F6), Crisp White (#FFFFFF)
    ========================================================================== */
 
 :root {
-  --navy-950: #061124;
-  --navy-900: #0A1931;
-  --navy-800: #112A4E;
-  --navy-700: #1B3B6F;
-  --cobalt-600: #1546D4;
-  --cobalt-500: #1D5BFF;
-  --cobalt-400: #3B82F6;
-  --sky-500: #0EA5E9;
-  --sky-300: #7DD3FC;
-  --ice-200: #DBEAFE;
-  --ice-100: #EAF2FF;
-  --ice-50: #F5F9FF;
+  --garnet-950: #1A050A;
+  --garnet-900: #2C0A12;
+  --garnet-800: #4A111E;
+  --garnet-700: #6E1B2E;
+  --crimson-600: #B91C1C;
+  --crimson-500: #DC2626;
+  --crimson-400: #EF4444;
+  --rose-500: #E11D48;
+  --rose-300: #FDA4AF;
+  --blush-200: #FECDD3;
+  --blush-100: #FFE8EB;
+  --blush-50: #FFF6F7;
   --white: #FFFFFF;
 
-  --text-primary: #0B1B34;
-  --text-secondary: #435775;
-  --text-muted: #647999;
+  --text-primary: #240A10;
+  --text-secondary: #5C3A42;
+  --text-muted: #825E66;
 
-  --border-subtle: rgba(15, 41, 82, 0.11);
-  --border-strong: rgba(29, 91, 255, 0.28);
+  --border-subtle: rgba(110, 27, 46, 0.12);
+  --border-strong: rgba(220, 38, 38, 0.3);
 
-  --shadow-sm: 0 2px 10px rgba(10, 25, 49, 0.05);
-  --shadow-md: 0 12px 32px rgba(10, 25, 49, 0.08);
-  --shadow-lg: 0 24px 56px rgba(10, 25, 49, 0.14);
-  --shadow-blue: 0 14px 32px rgba(29, 91, 255, 0.24);
+  --shadow-sm: 0 2px 10px rgba(44, 10, 18, 0.05);
+  --shadow-md: 0 12px 32px rgba(44, 10, 18, 0.09);
+  --shadow-lg: 0 24px 56px rgba(44, 10, 18, 0.15);
+  --shadow-red: 0 14px 32px rgba(220, 38, 38, 0.24);
 
   --radius-sm: 8px;
   --radius-md: 14px;
@@ -98,7 +98,7 @@ button, input, select {
   position: absolute;
   left: -9999px;
   top: 0;
-  background: var(--cobalt-500);
+  background: var(--crimson-500);
   color: var(--white);
   padding: 0.75rem 1.25rem;
   z-index: 1000;
@@ -137,7 +137,7 @@ button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 3px solid rgba(29, 91, 255, 0.38);
+  outline: 3px solid rgba(220, 38, 38, 0.38);
   outline-offset: 2px;
 }
 
@@ -157,54 +157,54 @@ select:focus-visible {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--cobalt-500), var(--cobalt-600));
+  background: linear-gradient(135deg, var(--crimson-500), var(--crimson-600));
   color: var(--white);
-  box-shadow: var(--shadow-blue);
+  box-shadow: var(--shadow-red);
 }
 
 .btn-primary:hover {
   transform: translateY(-1px);
-  background: linear-gradient(135deg, #2866FF, var(--cobalt-500));
+  background: linear-gradient(135deg, var(--crimson-400), var(--crimson-500));
 }
 
 .btn-secondary {
   background: var(--white);
-  color: var(--navy-900);
+  color: var(--garnet-900);
   border-color: var(--border-subtle);
   box-shadow: var(--shadow-sm);
 }
 
 .btn-secondary:hover {
-  border-color: var(--cobalt-400);
-  background: var(--ice-50);
+  border-color: var(--crimson-400);
+  background: var(--blush-50);
 }
 
 .btn-sky {
-  background: rgba(14, 165, 233, 0.18);
-  color: #BAE6FD;
-  border-color: rgba(125, 211, 252, 0.35);
+  background: rgba(244, 63, 94, 0.22);
+  color: #FECDD3;
+  border-color: rgba(253, 164, 175, 0.4);
 }
 
 .btn-sky:hover {
-  background: rgba(14, 165, 233, 0.32);
+  background: rgba(244, 63, 94, 0.36);
   color: var(--white);
 }
 
 .btn-white {
   background: var(--white);
-  color: var(--navy-900);
-  box-shadow: 0 12px 28px rgba(6, 17, 36, 0.24);
+  color: var(--garnet-900);
+  box-shadow: 0 12px 28px rgba(26, 5, 10, 0.24);
 }
 
 .btn-white:hover {
-  background: var(--ice-100);
+  background: var(--blush-100);
   transform: translateY(-1px);
 }
 
 .btn-outline-light {
   background: rgba(255, 255, 255, 0.08);
   color: var(--white);
-  border-color: rgba(255, 255, 255, 0.32);
+  border-color: rgba(255, 255, 255, 0.35);
 }
 
 .btn-outline-light:hover {
@@ -214,7 +214,7 @@ select:focus-visible {
 .text-btn {
   background: none;
   border: none;
-  color: var(--cobalt-500);
+  color: var(--crimson-500);
   font-weight: 600;
   font-size: 0.85rem;
   cursor: pointer;
@@ -233,7 +233,7 @@ select:focus-visible {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 255, 255, 0.88);
+  background: rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -259,8 +259,8 @@ select:focus-visible {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: var(--ice-100);
-  box-shadow: inset 0 0 0 1px rgba(29, 91, 255, 0.15);
+  background: var(--blush-100);
+  box-shadow: inset 0 0 0 1px rgba(220, 38, 38, 0.18);
 }
 
 .brand-text {
@@ -272,7 +272,7 @@ select:focus-visible {
 .brand-text strong {
   font-family: var(--font-display);
   font-size: 1.05rem;
-  color: var(--navy-900);
+  color: var(--garnet-900);
 }
 
 .brand-text small {
@@ -295,7 +295,7 @@ select:focus-visible {
 }
 
 .primary-nav a:hover {
-  color: var(--cobalt-500);
+  color: var(--crimson-500);
 }
 
 .header-actions {
@@ -310,18 +310,18 @@ select:focus-visible {
   gap: 0.45rem;
   padding: 0.42rem 0.78rem;
   border-radius: 999px;
-  background: var(--ice-100);
-  color: var(--navy-800);
+  background: var(--blush-100);
+  color: var(--garnet-800);
   font-size: 0.8rem;
   font-weight: 600;
-  border: 1px solid rgba(29, 91, 255, 0.16);
+  border: 1px solid rgba(220, 38, 38, 0.18);
 }
 
 .progress-dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--cobalt-500);
+  background: var(--crimson-500);
 }
 
 .mobile-menu-btn {
@@ -340,7 +340,7 @@ select:focus-visible {
 
 .mobile-menu-btn span {
   height: 2px;
-  background: var(--navy-900);
+  background: var(--garnet-900);
   border-radius: 2px;
 }
 
@@ -359,7 +359,7 @@ select:focus-visible {
 .mobile-nav-inner a {
   padding: 0.5rem 0;
   font-weight: 600;
-  color: var(--navy-900);
+  color: var(--garnet-900);
 }
 
 /* ==========================================================================
@@ -371,17 +371,17 @@ select:focus-visible {
   overflow: hidden;
   padding: 4.25rem 0 3.5rem;
   background:
-    radial-gradient(circle at 12% 10%, rgba(29, 91, 255, 0.11), transparent 44%),
-    radial-gradient(circle at 88% 18%, rgba(14, 165, 233, 0.13), transparent 42%),
-    linear-gradient(180deg, #F4F8FF 0%, #FFFFFF 100%);
+    radial-gradient(circle at 12% 10%, rgba(220, 38, 38, 0.11), transparent 44%),
+    radial-gradient(circle at 88% 18%, rgba(225, 29, 72, 0.12), transparent 42%),
+    linear-gradient(180deg, #FFF5F6 0%, #FFFFFF 100%);
 }
 
 .hero-bg-grid {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(to right, rgba(29, 91, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(29, 91, 255, 0.045) 1px, transparent 1px);
+    linear-gradient(to right, rgba(220, 38, 38, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(220, 38, 38, 0.045) 1px, transparent 1px);
   background-size: 44px 44px;
   mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
   pointer-events: none;
@@ -401,9 +401,9 @@ select:focus-visible {
   gap: 0.5rem;
   padding: 0.4rem 0.9rem;
   border-radius: 999px;
-  background: rgba(29, 91, 255, 0.09);
-  border: 1px solid rgba(29, 91, 255, 0.2);
-  color: var(--cobalt-600);
+  background: rgba(220, 38, 38, 0.09);
+  border: 1px solid rgba(220, 38, 38, 0.22);
+  color: var(--crimson-600);
   font-size: 0.82rem;
   font-weight: 700;
   margin-bottom: 1.2rem;
@@ -413,14 +413,14 @@ select:focus-visible {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--cobalt-500);
-  box-shadow: 0 0 0 4px rgba(29, 91, 255, 0.18);
+  background: var(--crimson-500);
+  box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.18);
 }
 
 .eyebrow-light {
-  background: rgba(125, 211, 252, 0.14);
-  border-color: rgba(125, 211, 252, 0.32);
-  color: #BAE6FD;
+  background: rgba(253, 164, 175, 0.16);
+  border-color: rgba(253, 164, 175, 0.36);
+  color: #FFE4E6;
 }
 
 .hero h1 {
@@ -430,7 +430,7 @@ select:focus-visible {
 }
 
 .text-gradient {
-  background: linear-gradient(125deg, var(--navy-900) 0%, var(--cobalt-500) 58%, var(--sky-500) 100%);
+  background: linear-gradient(125deg, var(--garnet-900) 0%, var(--crimson-500) 58%, var(--rose-500) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -472,19 +472,19 @@ select:focus-visible {
 .role-chip {
   background: var(--white);
   border: 1px solid var(--border-subtle);
-  color: var(--navy-800);
+  color: var(--garnet-800);
   padding: 0.36rem 0.78rem;
   border-radius: 999px;
   font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all var(--transition);
+  transition: border-color var(--transition), background var(--transition), color var(--transition);
 }
 
 .role-chip:hover {
-  border-color: var(--cobalt-500);
-  color: var(--cobalt-500);
-  background: var(--ice-50);
+  border-color: var(--crimson-500);
+  color: var(--crimson-600);
+  background: var(--blush-50);
 }
 
 .hero-visual-col {
@@ -495,8 +495,8 @@ select:focus-visible {
   position: relative;
   border-radius: var(--radius-xl);
   padding: 0.75rem;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(219, 234, 254, 0.65));
-  border: 1px solid rgba(29, 91, 255, 0.16);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(254, 205, 211, 0.65));
+  border: 1px solid rgba(220, 38, 38, 0.18);
   box-shadow: var(--shadow-lg);
 }
 
@@ -505,7 +505,7 @@ select:focus-visible {
   aspect-ratio: 16 / 9;
   object-fit: cover;
   border-radius: calc(var(--radius-xl) - 6px);
-  background: linear-gradient(135deg, var(--navy-900), var(--cobalt-500));
+  background: linear-gradient(135deg, var(--garnet-900), var(--crimson-500));
 }
 
 .floating-metric {
@@ -515,9 +515,9 @@ select:focus-visible {
   gap: 0.7rem;
   padding: 0.75rem 1rem;
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(29, 91, 255, 0.16);
+  border: 1px solid rgba(220, 38, 38, 0.18);
   box-shadow: var(--shadow-md);
 }
 
@@ -538,13 +538,13 @@ select:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--ice-100);
-  color: var(--cobalt-500);
+  background: var(--blush-100);
+  color: var(--crimson-600);
 }
 
 .metric-icon-sky {
-  background: rgba(14, 165, 233, 0.14);
-  color: var(--sky-500);
+  background: rgba(225, 29, 72, 0.13);
+  color: var(--rose-500);
 }
 
 .metric-label {
@@ -557,7 +557,7 @@ select:focus-visible {
 .metric-value {
   font-family: var(--font-display);
   font-size: 0.92rem;
-  color: var(--navy-900);
+  color: var(--garnet-900);
 }
 
 .metrics-strip {
@@ -567,14 +567,14 @@ select:focus-visible {
   gap: 1rem;
   padding: 1.35rem 1.5rem;
   border-radius: var(--radius-lg);
-  background: var(--navy-900);
+  background: var(--garnet-900);
   color: var(--white);
   box-shadow: var(--shadow-md);
 }
 
 .strip-item {
   padding-inline: 0.5rem;
-  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .strip-item:last-child {
@@ -591,7 +591,7 @@ select:focus-visible {
 
 .strip-item span {
   font-size: 0.82rem;
-  color: #B8CBE8;
+  color: #F4C7CE;
 }
 
 /* ==========================================================================
@@ -603,18 +603,18 @@ select:focus-visible {
 }
 
 .section-light {
-  background: var(--ice-50);
+  background: var(--blush-50);
 }
 
 .section-tint {
-  background: linear-gradient(180deg, #F0F6FF 0%, #F9FBFF 100%);
+  background: linear-gradient(180deg, #FFF1F3 0%, #FFF9FA 100%);
 }
 
 .section-dark {
   background:
-    radial-gradient(circle at 18% 12%, rgba(29, 91, 255, 0.24), transparent 45%),
-    radial-gradient(circle at 86% 85%, rgba(14, 165, 233, 0.18), transparent 45%),
-    var(--navy-950);
+    radial-gradient(circle at 18% 12%, rgba(220, 38, 38, 0.26), transparent 45%),
+    radial-gradient(circle at 86% 85%, rgba(225, 29, 72, 0.2), transparent 45%),
+    var(--garnet-950);
   color: var(--white);
 }
 
@@ -638,7 +638,7 @@ select:focus-visible {
 }
 
 .section-header.light-text .section-lead {
-  color: #BDD0EC;
+  color: #F2C9D0;
 }
 
 .section-tag {
@@ -647,17 +647,17 @@ select:focus-visible {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--cobalt-500);
-  background: var(--ice-100);
+  color: var(--crimson-600);
+  background: var(--blush-100);
   padding: 0.34rem 0.78rem;
   border-radius: 999px;
   margin-bottom: 0.85rem;
 }
 
 .tag-dark {
-  background: rgba(59, 130, 246, 0.18);
-  color: #93C5FD;
-  border: 1px solid rgba(147, 197, 253, 0.22);
+  background: rgba(244, 63, 94, 0.2);
+  color: #FDA4AF;
+  border: 1px solid rgba(253, 164, 175, 0.28);
 }
 
 .section-lead {
@@ -722,8 +722,8 @@ select:focus-visible {
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 0.85rem;
-  background: var(--ice-100);
-  color: var(--cobalt-600);
+  background: var(--blush-100);
+  color: var(--crimson-600);
 }
 
 .pillar-item h3 {
@@ -763,16 +763,16 @@ select:focus-visible {
 }
 
 .track-tab:hover {
-  border-color: var(--cobalt-400);
-  color: var(--navy-900);
+  border-color: var(--crimson-400);
+  color: var(--garnet-900);
 }
 
 .track-tab.active,
 .track-tab.active:hover {
-  background: linear-gradient(135deg, var(--navy-900), var(--cobalt-600));
+  background: linear-gradient(135deg, var(--garnet-900), var(--crimson-600));
   color: var(--white);
   border-color: transparent;
-  box-shadow: var(--shadow-blue);
+  box-shadow: var(--shadow-red);
 }
 
 .track-panel {
@@ -796,8 +796,8 @@ select:focus-visible {
   gap: 0.4rem;
   font-size: 0.78rem;
   font-weight: 700;
-  color: var(--cobalt-600);
-  background: var(--ice-100);
+  color: var(--crimson-600);
+  background: var(--blush-100);
   padding: 0.3rem 0.75rem;
   border-radius: 999px;
   margin-bottom: 0.9rem;
@@ -823,14 +823,14 @@ select:focus-visible {
 .workflow-card {
   padding: 1rem;
   border-radius: var(--radius-md);
-  background: var(--ice-50);
-  border: 1px solid rgba(29, 91, 255, 0.12);
+  background: var(--blush-50);
+  border: 1px solid rgba(220, 38, 38, 0.13);
 }
 
 .workflow-card strong {
   display: block;
   font-size: 0.94rem;
-  color: var(--navy-900);
+  color: var(--garnet-900);
   margin-bottom: 0.25rem;
 }
 
@@ -840,7 +840,7 @@ select:focus-visible {
 }
 
 .track-sidebar {
-  background: linear-gradient(160deg, var(--navy-900) 0%, var(--navy-800) 100%);
+  background: linear-gradient(160deg, var(--garnet-900) 0%, var(--garnet-800) 100%);
   color: var(--white);
   border-radius: var(--radius-lg);
   padding: 1.7rem;
@@ -864,17 +864,17 @@ select:focus-visible {
   align-items: baseline;
   gap: 0.75rem;
   padding-bottom: 0.75rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .track-kpi-item span {
   font-size: 0.84rem;
-  color: #B9CCE8;
+  color: #F4C7CE;
 }
 
 .track-kpi-item strong {
   font-family: var(--font-display);
-  color: var(--sky-300);
+  color: var(--rose-300);
   font-size: 0.98rem;
   text-align: right;
 }
@@ -891,8 +891,8 @@ select:focus-visible {
   font-weight: 600;
   padding: 0.3rem 0.65rem;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.1);
-  color: #DCEAFE;
+  background: rgba(255, 255, 255, 0.11);
+  color: #FFE4E6;
 }
 
 /* ==========================================================================
@@ -931,13 +931,13 @@ select:focus-visible {
 
 .progress-card-header strong {
   font-family: var(--font-display);
-  color: var(--cobalt-600);
+  color: var(--crimson-600);
   font-size: 1.05rem;
 }
 
 .progress-bar-track {
   height: 10px;
-  background: var(--ice-100);
+  background: var(--blush-100);
   border-radius: 999px;
   overflow: hidden;
   margin: 0.65rem 0;
@@ -945,7 +945,7 @@ select:focus-visible {
 
 .progress-bar-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--cobalt-500), var(--sky-500));
+  background: linear-gradient(90deg, var(--crimson-500), var(--rose-500));
   border-radius: 999px;
   transition: width 0.35s ease;
 }
@@ -966,18 +966,18 @@ select:focus-visible {
   font-size: 0.86rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all var(--transition);
+  transition: border-color var(--transition), background var(--transition), color var(--transition);
 }
 
 .filter-pill:hover {
-  border-color: var(--cobalt-400);
-  color: var(--cobalt-600);
+  border-color: var(--crimson-400);
+  color: var(--crimson-600);
 }
 
 .filter-pill.active {
-  background: var(--cobalt-500);
+  background: var(--crimson-500);
   color: var(--white);
-  border-color: var(--cobalt-500);
+  border-color: var(--crimson-500);
 }
 
 .lesson-grid {
@@ -1005,8 +1005,8 @@ select:focus-visible {
 }
 
 .lesson-card.completed {
-  border-color: rgba(14, 165, 233, 0.45);
-  background: linear-gradient(180deg, #FFFFFF 0%, #F5FAFF 100%);
+  border-color: rgba(225, 29, 72, 0.42);
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF5F7 100%);
 }
 
 .lesson-meta {
@@ -1025,10 +1025,10 @@ select:focus-visible {
   font-weight: 700;
 }
 
-.badge-owner { background: #E0EAFF; color: #1644B8; }
-.badge-marketer { background: #E0F2FE; color: #0369A1; }
-.badge-online { background: #DBEAFE; color: #1D4ED8; }
-.badge-offline { background: #E6F0FA; color: #0F2E5C; }
+.badge-owner { background: #FFE4E6; color: #9F1239; }
+.badge-marketer { background: #FEE2E2; color: #B91C1C; }
+.badge-online { background: #FCE7F3; color: #9D174D; }
+.badge-offline { background: #FDE8E8; color: #6E1B2E; }
 
 .lesson-duration {
   font-size: 0.76rem;
@@ -1039,7 +1039,7 @@ select:focus-visible {
 .lesson-stage {
   font-size: 0.74rem;
   font-weight: 700;
-  color: var(--cobalt-500);
+  color: var(--crimson-500);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-bottom: 0.35rem;
@@ -1072,7 +1072,7 @@ select:focus-visible {
 }
 
 .status-chip.done {
-  color: #0284C7;
+  color: var(--crimson-600);
 }
 
 /* ==========================================================================
@@ -1105,7 +1105,7 @@ select:focus-visible {
 .field-group label {
   font-size: 0.88rem;
   font-weight: 600;
-  color: var(--navy-900);
+  color: var(--garnet-900);
 }
 
 .field-label-row {
@@ -1118,8 +1118,8 @@ select:focus-visible {
 .field-label-row output {
   font-family: var(--font-display);
   font-weight: 700;
-  color: var(--cobalt-600);
-  background: var(--ice-100);
+  color: var(--crimson-600);
+  background: var(--blush-100);
   padding: 0.2rem 0.65rem;
   border-radius: 999px;
   font-size: 0.84rem;
@@ -1138,7 +1138,7 @@ select:focus-visible {
 
 .range-input {
   width: 100%;
-  accent-color: var(--cobalt-500);
+  accent-color: var(--crimson-500);
   cursor: pointer;
 }
 
@@ -1153,8 +1153,8 @@ select:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 1.35rem;
-  background: var(--ice-50);
-  border: 1px solid rgba(29, 91, 255, 0.14);
+  background: var(--blush-50);
+  border: 1px solid rgba(220, 38, 38, 0.15);
   border-radius: var(--radius-lg);
   padding: 1.6rem;
 }
@@ -1163,7 +1163,7 @@ select:focus-visible {
   display: inline-block;
   font-size: 0.76rem;
   font-weight: 700;
-  color: var(--cobalt-600);
+  color: var(--crimson-600);
   margin-bottom: 0.9rem;
 }
 
@@ -1191,16 +1191,16 @@ select:focus-visible {
 .kpi-box strong {
   font-family: var(--font-display);
   font-size: 1.65rem;
-  color: var(--navy-900);
+  color: var(--garnet-900);
 }
 
 .kpi-box-accent {
-  background: linear-gradient(135deg, var(--navy-900), var(--cobalt-600));
+  background: linear-gradient(135deg, var(--garnet-900), var(--crimson-600));
   border-color: transparent;
 }
 
 .kpi-box-accent span {
-  color: #C7DCFF;
+  color: #FECDD3;
 }
 
 .kpi-box-accent strong {
@@ -1226,7 +1226,7 @@ select:focus-visible {
 
 .kpi-secondary strong {
   font-family: var(--font-display);
-  color: var(--cobalt-600);
+  color: var(--crimson-600);
   font-size: 1.05rem;
 }
 
@@ -1234,8 +1234,8 @@ select:focus-visible {
   flex-shrink: 0;
   padding: 0.35rem 0.75rem;
   border-radius: 999px;
-  background: var(--ice-100);
-  color: var(--navy-800);
+  background: var(--blush-100);
+  color: var(--garnet-800);
   font-size: 0.78rem;
   font-weight: 700;
 }
@@ -1259,7 +1259,7 @@ select:focus-visible {
 
 .bar-track {
   height: 11px;
-  background: var(--ice-200);
+  background: var(--blush-200);
   border-radius: 999px;
   overflow: hidden;
 }
@@ -1271,11 +1271,11 @@ select:focus-visible {
 }
 
 .bar-fill-muted {
-  background: #8AA4C8;
+  background: #B88B94;
 }
 
 .bar-fill-blue {
-  background: linear-gradient(90deg, var(--cobalt-500), var(--sky-500));
+  background: linear-gradient(90deg, var(--crimson-500), var(--rose-500));
 }
 
 .plan-list {
@@ -1288,18 +1288,18 @@ select:focus-visible {
 }
 
 /* ==========================================================================
-   Interactive Prompt Lab (Dark Blue Surface)
+   Interactive Prompt Lab (Deep Burgundy Surface)
    ========================================================================== */
 
 .lab-shell {
   display: grid;
   grid-template-columns: 0.92fr 1.08fr;
   gap: 1.75rem;
-  background: rgba(17, 42, 78, 0.56);
-  border: 1px solid rgba(147, 197, 253, 0.18);
+  background: rgba(74, 17, 30, 0.56);
+  border: 1px solid rgba(253, 164, 175, 0.2);
   border-radius: var(--radius-xl);
   padding: 1.8rem;
-  box-shadow: 0 24px 60px rgba(3, 9, 20, 0.45);
+  box-shadow: 0 24px 60px rgba(20, 3, 7, 0.45);
 }
 
 .lab-sidebar {
@@ -1309,7 +1309,7 @@ select:focus-visible {
 }
 
 .lab-sidebar label {
-  color: #D6E6FF;
+  color: #FFE4E6;
 }
 
 .lab-role-grid {
@@ -1321,42 +1321,42 @@ select:focus-visible {
 .lab-role-btn {
   padding: 0.62rem 0.8rem;
   border-radius: 10px;
-  border: 1px solid rgba(147, 197, 253, 0.22);
-  background: rgba(10, 25, 49, 0.7);
-  color: #C7DCFF;
+  border: 1px solid rgba(253, 164, 175, 0.24);
+  background: rgba(44, 10, 18, 0.72);
+  color: #FECDD3;
   font-size: 0.84rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all var(--transition);
+  transition: border-color var(--transition), background var(--transition), color var(--transition);
 }
 
 .lab-role-btn:hover {
-  border-color: var(--sky-300);
+  border-color: var(--rose-300);
   color: var(--white);
 }
 
 .lab-role-btn.active {
-  background: var(--cobalt-500);
-  border-color: var(--cobalt-400);
+  background: var(--crimson-500);
+  border-color: var(--crimson-400);
   color: var(--white);
 }
 
 .select-dark,
 .input-dark {
-  background: rgba(6, 17, 36, 0.78);
-  border-color: rgba(147, 197, 253, 0.22);
+  background: rgba(26, 5, 10, 0.8);
+  border-color: rgba(253, 164, 175, 0.24);
   color: var(--white);
 }
 
 .input-dark::placeholder {
-  color: #7E99BE;
+  color: #C48B96;
 }
 
 .lab-output-panel {
   display: flex;
   flex-direction: column;
-  background: #071327;
-  border: 1px solid rgba(147, 197, 253, 0.18);
+  background: #1E070D;
+  border: 1px solid rgba(253, 164, 175, 0.2);
   border-radius: var(--radius-lg);
   overflow: hidden;
 }
@@ -1367,8 +1367,8 @@ select:focus-visible {
   align-items: center;
   gap: 0.75rem;
   padding: 0.85rem 1.1rem;
-  border-bottom: 1px solid rgba(147, 197, 253, 0.15);
-  background: rgba(17, 42, 78, 0.48);
+  border-bottom: 1px solid rgba(253, 164, 175, 0.16);
+  background: rgba(74, 17, 30, 0.5);
 }
 
 .lab-mode-tabs {
@@ -1381,14 +1381,14 @@ select:focus-visible {
   border-radius: 8px;
   border: none;
   background: transparent;
-  color: #9EB8DD;
+  color: #E2A8B2;
   font-size: 0.84rem;
   font-weight: 600;
   cursor: pointer;
 }
 
 .lab-mode-tab.active {
-  background: rgba(29, 91, 255, 0.28);
+  background: rgba(220, 38, 38, 0.34);
   color: var(--white);
 }
 
@@ -1407,7 +1407,7 @@ select:focus-visible {
   font-family: var(--font-mono);
   font-size: 0.84rem;
   line-height: 1.65;
-  color: #E2EEFF;
+  color: #FFF0F2;
   white-space: pre-wrap;
   word-break: break-word;
 }
@@ -1418,16 +1418,16 @@ select:focus-visible {
   align-items: center;
   gap: 0.45rem;
   padding-top: 0.9rem;
-  border-top: 1px solid rgba(147, 197, 253, 0.14);
+  border-top: 1px solid rgba(253, 164, 175, 0.16);
   font-size: 0.76rem;
-  color: #8CA8CF;
+  color: #D69BA6;
 }
 
 .anatomy-pill {
   padding: 0.22rem 0.6rem;
   border-radius: 999px;
-  background: rgba(14, 165, 233, 0.16);
-  color: #7DD3FC;
+  background: rgba(244, 63, 94, 0.2);
+  color: #FDA4AF;
   font-weight: 600;
 }
 
@@ -1436,15 +1436,15 @@ select:focus-visible {
   align-self: flex-start;
   font-size: 0.76rem;
   font-weight: 700;
-  color: #7DD3FC;
-  background: rgba(14, 165, 233, 0.15);
+  color: #FDA4AF;
+  background: rgba(244, 63, 94, 0.18);
   padding: 0.28rem 0.7rem;
   border-radius: 999px;
 }
 
 .sample-content {
   font-size: 0.9rem;
-  color: #DCE9FA;
+  color: #FCE4E8;
   display: grid;
   gap: 0.75rem;
 }
@@ -1476,7 +1476,7 @@ select:focus-visible {
   align-items: center;
   font-size: 0.84rem;
   font-weight: 600;
-  color: var(--cobalt-600);
+  color: var(--crimson-600);
   margin-bottom: 0.65rem;
 }
 
@@ -1495,16 +1495,16 @@ select:focus-visible {
   padding: 1rem 1.15rem;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
-  background: var(--ice-50);
-  color: var(--navy-900);
+  background: var(--blush-50);
+  color: var(--garnet-900);
   font-weight: 500;
   cursor: pointer;
-  transition: all var(--transition);
+  transition: transform var(--transition), border-color var(--transition), background var(--transition);
 }
 
 .quiz-option:hover {
-  border-color: var(--cobalt-500);
-  background: var(--ice-100);
+  border-color: var(--crimson-500);
+  background: var(--blush-100);
   transform: translateX(3px);
 }
 
@@ -1522,7 +1522,7 @@ select:focus-visible {
 .score-ring {
   padding: 0.55rem 1rem;
   border-radius: 12px;
-  background: linear-gradient(135deg, var(--navy-900), var(--cobalt-500));
+  background: linear-gradient(135deg, var(--garnet-900), var(--crimson-500));
   color: var(--white);
   font-family: var(--font-display);
   font-weight: 800;
@@ -1541,7 +1541,7 @@ select:focus-visible {
   gap: 1rem;
   padding: 0.9rem 1rem;
   border-radius: var(--radius-md);
-  background: var(--ice-50);
+  background: var(--blush-50);
   border: 1px solid var(--border-subtle);
 }
 
@@ -1585,7 +1585,7 @@ select:focus-visible {
 .case-stat {
   font-family: var(--font-display);
   font-weight: 800;
-  color: var(--cobalt-600);
+  color: var(--crimson-600);
   font-size: 0.95rem;
 }
 
@@ -1604,7 +1604,7 @@ select:focus-visible {
   border-top: 1px solid var(--border-subtle);
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--navy-700);
+  color: var(--garnet-700);
 }
 
 .faq-container {
@@ -1636,13 +1636,13 @@ select:focus-visible {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 1rem;
-  color: var(--navy-900);
+  color: var(--garnet-900);
   cursor: pointer;
 }
 
 .faq-icon {
   font-size: 1.25rem;
-  color: var(--cobalt-500);
+  color: var(--crimson-500);
   transition: transform var(--transition);
 }
 
@@ -1661,7 +1661,7 @@ select:focus-visible {
    ========================================================================== */
 
 .cta-banner {
-  background: linear-gradient(125deg, var(--navy-900) 0%, var(--cobalt-600) 68%, var(--sky-500) 100%);
+  background: linear-gradient(125deg, var(--garnet-900) 0%, var(--crimson-600) 68%, var(--rose-500) 100%);
   color: var(--white);
   padding: 4.2rem 0;
 }
@@ -1681,7 +1681,7 @@ select:focus-visible {
 }
 
 .cta-banner p {
-  color: #D7E7FF;
+  color: #FFE4E6;
   max-width: 54ch;
 }
 
@@ -1693,8 +1693,8 @@ select:focus-visible {
 }
 
 .site-footer {
-  background: var(--navy-950);
-  color: #B4C7E4;
+  background: var(--garnet-950);
+  color: #DFB7BF;
   padding: 4rem 0 2rem;
 }
 
@@ -1703,7 +1703,7 @@ select:focus-visible {
   grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
   gap: 2.2rem;
   padding-bottom: 2.5rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .footer-brand .brand-text strong {
@@ -1711,7 +1711,7 @@ select:focus-visible {
 }
 
 .footer-brand .brand-text small {
-  color: #8CA5CA;
+  color: #C7929D;
 }
 
 .footer-brand p {
@@ -1736,7 +1736,7 @@ select:focus-visible {
 }
 
 .site-footer ul a:hover {
-  color: var(--sky-300);
+  color: var(--rose-300);
 }
 
 .footer-note {
@@ -1752,7 +1752,7 @@ select:focus-visible {
   gap: 0.75rem;
   padding-top: 1.5rem;
   font-size: 0.8rem;
-  color: #7D95B8;
+  color: #B4828D;
 }
 
 /* ==========================================================================
@@ -1763,15 +1763,11 @@ select:focus-visible {
   position: fixed;
   inset: 0;
   z-index: 300;
-  background: rgba(6, 17, 36, 0.68);
+  background: rgba(26, 5, 10, 0.68);
   backdrop-filter: blur(6px);
   display: grid;
   place-items: center;
   padding: 1.25rem;
-}
-
-.modal-backdrop[hidden] {
-  display: none;
 }
 
 .modal-dialog {
@@ -1805,7 +1801,7 @@ select:focus-visible {
 }
 
 .modal-close {
-  background: var(--ice-50);
+  background: var(--blush-50);
   border: 1px solid var(--border-subtle);
   width: 36px;
   height: 36px;
@@ -1813,7 +1809,7 @@ select:focus-visible {
   font-size: 1.35rem;
   line-height: 1;
   cursor: pointer;
-  color: var(--navy-900);
+  color: var(--garnet-900);
 }
 
 .modal-body {
@@ -1828,11 +1824,11 @@ select:focus-visible {
   gap: 0.75rem;
   padding: 1.1rem 1.65rem;
   border-top: 1px solid var(--border-subtle);
-  background: var(--ice-50);
+  background: var(--blush-50);
 }
 
 .lesson-block {
-  background: var(--ice-50);
+  background: var(--blush-50);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 1.1rem 1.2rem;
@@ -1841,7 +1837,7 @@ select:focus-visible {
 .lesson-block h4 {
   font-size: 0.94rem;
   margin-bottom: 0.55rem;
-  color: var(--navy-900);
+  color: var(--garnet-900);
 }
 
 .lesson-block ul,
@@ -1855,8 +1851,8 @@ select:focus-visible {
 }
 
 .lesson-prompt-box {
-  background: var(--navy-950);
-  color: #E2EEFF;
+  background: var(--garnet-950);
+  color: #FFF0F2;
   border-radius: var(--radius-md);
   padding: 1rem 1.1rem;
 }
@@ -1870,7 +1866,7 @@ select:focus-visible {
 
 .lesson-prompt-head strong {
   font-size: 0.84rem;
-  color: var(--sky-300);
+  color: var(--rose-300);
 }
 
 .check-option {
@@ -1887,9 +1883,9 @@ select:focus-visible {
 }
 
 .check-option.correct {
-  border-color: #0284C7;
-  background: #E0F2FE;
-  color: #0C4A6E;
+  border-color: #059669;
+  background: #ECFDF5;
+  color: #065F46;
   font-weight: 600;
 }
 
@@ -1903,7 +1899,7 @@ select:focus-visible {
   margin-top: 0.7rem;
   font-size: 0.86rem;
   font-weight: 600;
-  color: var(--navy-800);
+  color: var(--garnet-800);
 }
 
 .modal-intro {
@@ -1933,8 +1929,8 @@ select:focus-visible {
   text-align: center;
   padding: 1.2rem;
   border-radius: var(--radius-md);
-  background: var(--ice-50);
-  border: 1px solid rgba(29, 91, 255, 0.2);
+  background: var(--blush-50);
+  border: 1px solid rgba(220, 38, 38, 0.22);
 }
 
 .success-icon {
@@ -1944,7 +1940,7 @@ select:focus-visible {
   margin: 0 auto 0.65rem;
   display: grid;
   place-items: center;
-  background: var(--cobalt-500);
+  background: var(--crimson-500);
   color: var(--white);
   font-weight: 800;
   font-size: 1.2rem;
@@ -1978,11 +1974,11 @@ select:focus-visible {
   right: 1.5rem;
   bottom: 1.5rem;
   z-index: 400;
-  background: var(--navy-900);
+  background: var(--garnet-900);
   color: var(--white);
   padding: 0.85rem 1.2rem;
   border-radius: 12px;
-  border: 1px solid rgba(125, 211, 252, 0.35);
+  border: 1px solid rgba(253, 164, 175, 0.4);
   box-shadow: var(--shadow-lg);
   font-size: 0.88rem;
   font-weight: 600;
@@ -2049,7 +2045,7 @@ select:focus-visible {
 
   .strip-item {
     border-right: none;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
     padding-bottom: 0.85rem;
   }
 
