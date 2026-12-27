@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI for Business — Practical AI Education to Boost Business Performance</title>
+  <meta
+    name="description"
+    content="Practical, zero-code AI education built for business owners, marketers, online retailers, and offline retailers. Master workflows, calculate AI ROI, and test real business prompts."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="AI for Business Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#brandGrad)" />
+            <path d="M7.5 16L11.8 7.5L16.2 16M9.3 13.2H14.4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="17.5" cy="7.2" r="1.5" fill="#7DD3FC" />
+            <defs>
+              <linearGradient id="brandGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#1D5BFF" />
+                <stop offset="1" stop-color="#0A1931" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>AI for Business</strong>
+          <small>Executive &amp; Retail Academy</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#tracks">Tracks</a>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#calculator">ROI Calculator</a>
+        <a href="#prompt-lab">Prompt Lab</a>
+        <a href="#quiz">Readiness Quiz</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#curriculum" class="progress-pill" id="headerProgressPill" title="Your completed lessons">
+          <span class="progress-dot" aria-hidden="true"></span>
+          <span id="headerProgressText">0/12 Completed</span>
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" data-open-enroll>
+          Get Free Starter Kit
+        </button>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#tracks">Learning Tracks</a>
+        <a href="#curriculum">Interactive Curriculum</a>
+        <a href="#calculator">AI ROI Calculator</a>
+        <a href="#prompt-lab">Prompt Playbook Lab</a>
+        <a href="#quiz">2-Min Readiness Quiz</a>
+        <a href="#faq">FAQ</a>
+        <button type="button" class="btn btn-primary" data-open-enroll>Get Free Starter Kit</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Practical No-Code AI Education · Built for Real Operators
+          </div>
+          <h1>
+            <span class="text-gradient">AI for Business:</span>
+            Turn Practical AI Into Higher Margins &amp; Faster Growth
+          </h1>
+          <p class="hero-subtitle">
+            Skip the technical jargon. Learn step-by-step AI playbooks tailored specifically for
+            <strong>business owners</strong>, <strong>marketers</strong>, <strong>online retailers</strong>,
+            and <strong>offline retailers</strong>—with hands-on lessons, ROI calculators, and copy-ready prompts.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#quiz" class="btn btn-primary btn-lg">
+              Take 2-Min Readiness Quiz
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#curriculum" class="btn btn-secondary btn-lg">
+              Explore Free Lessons
+            </a>
+          </div>
+
+          <div class="audience-quick-bar">
+            <span class="quick-label">Jump to your role:</span>
+            <div class="quick-chips" role="group" aria-label="Quick role selector">
+              <button type="button" class="role-chip" data-jump-role="owner">Business Owners</button>
+              <button type="button" class="role-chip" data-jump-role="marketer">Marketers</button>
+              <button type="button" class="role-chip" data-jump-role="online">Online Retailers</button>
+              <button type="button" class="role-chip" data-jump-role="offline">Offline Retailers</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-col">
+          <div class="hero-visual-frame">
+            <img
+              src="assets/hero-ai-business.jpg"
+              alt="Abstract blue visualization of AI analytics, marketing campaigns, and omnichannel retail workflows accelerating business growth"
+              class="hero-img"
+              width="800"
+              height="450"
+            />
+            <div class="floating-metric floating-metric-top">
+              <div class="metric-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M3 17l6-6 4 4 8-8m0 0h-6m6 0v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <span class="metric-label">Avg. Workflow Speedup</span>
+                <strong class="metric-value">3.4× Faster Execution</strong>
+              </div>
+            </div>
+            <div class="floating-metric floating-metric-bottom">
+              <div class="metric-icon metric-icon-sky" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                  <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <span class="metric-label">Team Time Reclaimed</span>
+                <strong class="metric-value">8–14 hrs / week</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proof / Key Learning Pillars Bar -->
+      <div class="container">
+        <div class="metrics-strip">
+          <div class="strip-item">
+            <strong>4 Role Tracks</strong>
+            <span>Owner, Marketer, Online &amp; Offline Retail</span>
+          </div>
+          <div class="strip-item">
+            <strong>12 Hands-On Lessons</strong>
+            <span>Interactive playbooks &amp; knowledge checks</span>
+          </div>
+          <div class="strip-item">
+            <strong>100% No-Code</strong>
+            <span>Deployable this week without engineers</span>
+          </div>
+          <div class="strip-item">
+            <strong>Live Tools Included</strong>
+            <span>ROI estimator, prompt lab &amp; quiz</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Proposition / Ecosystem Banner -->
+    <section class="section section-light" id="ecosystem">
+      <div class="container ecosystem-grid">
+        <div class="ecosystem-media">
+          <img
+            src="assets/audience-ecosystem.jpg"
+            alt="Illustration showing business owners, marketers, online e-commerce retailers, and brick-and-mortar store owners using AI together"
+            class="ecosystem-img"
+            width="800"
+            height="450"
+          />
+        </div>
+        <div class="ecosystem-content">
+          <span class="section-tag">Why AI for Business?</span>
+          <h2>Built for Commercial Results, Not Computer Science Theory</h2>
+          <p class="section-lead">
+            Most AI courses teach developers how to train neural networks. <strong>AI for Business</strong>
+            teaches decision-makers and operators how to lower acquisition costs, eliminate repetitive admin,
+            prevent stockouts, and convert more buyers—both online and in physical stores.
+          </p>
+          <div class="pillar-list">
+            <div class="pillar-item">
+              <span class="pillar-badge" aria-hidden="true">01</span>
+              <div>
+                <h3>Outcome-First Curriculum</h3>
+                <p>Every lesson starts with a concrete P&amp;L bottleneck—never abstract hype—and ends with a repeatable workflow.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-badge" aria-hidden="true">02</span>
+              <div>
+                <h3>Online &amp; Brick-and-Mortar Ready</h3>
+                <p>Dedicated systems for e-commerce funnels AND physical retail operations like local foot traffic, POS forecasting, and staff scheduling.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-badge" aria-hidden="true">03</span>
+              <div>
+                <h3>Interactive Practice Built In</h3>
+                <p>Don't just read—model your business ROI, customize live prompts in our sandbox, and track your mastery right in your browser.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Role-Based Learning Tracks -->
+    <section class="section" id="tracks">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Tailored Learning Tracks</span>
+          <h2>Choose Your Business Role to See Your AI Blueprint</h2>
+          <p class="section-lead">
+            Every business role wins differently with AI. Select your focus area below to inspect the exact workflows,
+            tools, and KPIs you will master.
+          </p>
+        </div>
+
+        <div class="track-tabs" role="tablist" aria-label="Target audience learning tracks" id="trackTabs">
+          <button type="button" class="track-tab active" role="tab" aria-selected="true" aria-controls="trackPanel" id="tab-owner" data-track="owner">
+            <span class="tab-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Business Owners</span>
+          </button>
+          <button type="button" class="track-tab" role="tab" aria-selected="false" aria-controls="trackPanel" id="tab-marketer" data-track="marketer">
+            <span class="tab-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Marketers</span>
+          </button>
+          <button type="button" class="track-tab" role="tab" aria-selected="false" aria-controls="trackPanel" id="tab-online" data-track="online">
+            <span class="tab-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Online Retailers</span>
+          </button>
+          <button type="button" class="track-tab" role="tab" aria-selected="false" aria-controls="trackPanel" id="tab-offline" data-track="offline">
+            <span class="tab-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 9l1.5-5h15L21 9M3 9v11a1 1 0 001 1h16a1 1 0 001-1V9M3 9a3 3 0 006 0 3 3 0 006 0 3 3 0 006 0M9 21v-6h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Offline Retailers</span>
+          </button>
+        </div>
+
+        <div class="track-panel" id="trackPanel" role="tabpanel" aria-live="polite">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Course Curriculum & Mini-Lessons -->
+    <section class="section section-tint" id="curriculum">
+      <div class="container">
+        <div class="curriculum-top">
+          <div>
+            <span class="section-tag">Interactive Learning Library</span>
+            <h2>Hands-On Curriculum &amp; Actionable Mini-Lessons</h2>
+            <p class="section-lead">
+              Click any module below to open the full interactive lesson, copy the business prompt template,
+              test your understanding, and track your completion progress.
+            </p>
+          </div>
+          <div class="progress-card" aria-label="Course completion progress">
+            <div class="progress-card-header">
+              <span>Your Learning Progress</span>
+              <strong id="curriculumProgressPercent">0%</strong>
+            </div>
+            <div class="progress-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="curriculumProgressBar">
+              <div class="progress-bar-fill" id="curriculumProgressFill" style="width: 0%"></div>
+            </div>
+            <div class="progress-card-footer">
+              <span id="curriculumProgressCount">0 of 12 lessons completed</span>
+              <button type="button" class="text-btn" id="resetProgressBtn">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter curriculum by role" id="curriculumFilters">
+          <button type="button" class="filter-pill active" data-filter="all">All Tracks (12)</button>
+          <button type="button" class="filter-pill" data-filter="owner">Business Owners (3)</button>
+          <button type="button" class="filter-pill" data-filter="marketer">Marketers (3)</button>
+          <button type="button" class="filter-pill" data-filter="online">Online Retailers (3)</button>
+          <button type="button" class="filter-pill" data-filter="offline">Offline Retailers (3)</button>
+        </div>
+
+        <div class="lesson-grid" id="lessonGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive AI Business ROI Calculator -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Business Impact Estimator</span>
+          <h2>Calculate Your AI Time Savings &amp; Revenue Opportunity</h2>
+          <p class="section-lead">
+            Adjust the sliders to match your business today and see a realistic estimate of monthly hours reclaimed,
+            annualized value unlocked, and your highest-ROI first 30 days.
+          </p>
+        </div>
+
+        <div class="calc-shell">
+          <div class="calc-inputs">
+            <div class="field-group">
+              <label for="calcRole">Your Primary Business Role</label>
+              <select id="calcRole" class="select-input">
+                <option value="owner">Business Owner / Founder</option>
+                <option value="marketer">Marketing Lead / Growth Marketer</option>
+                <option value="online">Online Retailer / E-Commerce Operator</option>
+                <option value="offline">Offline Retailer / Physical Store Owner</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <label for="calcTeam">Team Members Adopting AI</label>
+                <output id="calcTeamVal" for="calcTeam">5 people</output>
+              </div>
+              <input type="range" id="calcTeam" min="1" max="40" value="5" class="range-input" />
+              <div class="range-ticks"><span>1</span><span>10</span><span>20</span><span>40</span></div>
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <label for="calcHours">Repetitive Admin / Content / Ops Hours per Person / Week</label>
+                <output id="calcHoursVal" for="calcHours">10 hrs/wk</output>
+              </div>
+              <input type="range" id="calcHours" min="2" max="25" value="10" class="range-input" />
+              <div class="range-ticks"><span>2h</span><span>10h</span><span>18h</span><span>25h</span></div>
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <label for="calcRate">Blended Hourly Value of Team Time (USD)</label>
+                <output id="calcRateVal" for="calcRate">$45/hr</output>
+              </div>
+              <input type="range" id="calcRate" min="15" max="150" step="5" value="45" class="range-input" />
+              <div class="range-ticks"><span>$15</span><span>$50</span><span>$100</span><span>$150</span></div>
+            </div>
+
+            <div class="field-group">
+              <label for="calcRevenue">Current Monthly Revenue Band</label>
+              <select id="calcRevenue" class="select-input">
+                <option value="25000">Under $25,000 / month</option>
+                <option value="75000" selected>$25,000 – $100,000 / month</option>
+                <option value="250000">$100,000 – $500,000 / month</option>
+                <option value="750000">$500,000+ / month</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-results-top">
+              <span class="results-badge">Conservative AI Adoption Model (35%–45% Task Compression)</span>
+              <div class="kpi-pair">
+                <div class="kpi-box">
+                  <span>Monthly Hours Reclaimed</span>
+                  <strong id="resMonthlyHours">88 hrs</strong>
+                </div>
+                <div class="kpi-box kpi-box-accent">
+                  <span>Annual Productivity Value</span>
+                  <strong id="resAnnualValue">$47,520</strong>
+                </div>
+              </div>
+              <div class="kpi-secondary">
+                <div>
+                  <span>Projected Annual Revenue Lift (Conversion &amp; Retention)</span>
+                  <strong id="resRevenueLift">+$54,000 – $90,000 / yr</strong>
+                </div>
+                <div class="payback-chip" id="resPayback">Est. ROI Payback: &lt; 2 weeks</div>
+              </div>
+            </div>
+
+            <div class="calc-visual-bars">
+              <h4>Weekly Repetitive Workload Comparison (Whole Team)</h4>
+              <div class="bar-row">
+                <div class="bar-meta">
+                  <span>Current Manual Workflow</span>
+                  <strong id="barManualLabel">50 hrs/wk</strong>
+                </div>
+                <div class="bar-track"><div class="bar-fill bar-fill-muted" id="barManual" style="width: 100%"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta">
+                  <span>With AI-Assisted Playbooks</span>
+                  <strong id="barAiLabel">29 hrs/wk</strong>
+                </div>
+                <div class="bar-track"><div class="bar-fill bar-fill-blue" id="barAi" style="width: 58%"></div></div>
+              </div>
+            </div>
+
+            <div class="calc-action-plan">
+              <h4 id="calcPlanTitle">Recommended First 30-Day Quick Wins</h4>
+              <ul id="calcPlanList" class="plan-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive AI Prompt Playbook Lab -->
+    <section class="section section-dark" id="prompt-lab">
+      <div class="container">
+        <div class="section-header center light-text">
+          <span class="section-tag tag-dark">Hands-On Practice Sandbox</span>
+          <h2>Interactive AI Prompt Playbook Lab</h2>
+          <p class="section-lead">
+            The difference between generic AI fluff and executive-grade business output is prompt architecture.
+            Pick a real business scenario, customize your details, and copy a battle-tested prompt immediately.
+          </p>
+        </div>
+
+        <div class="lab-shell">
+          <div class="lab-sidebar">
+            <div class="field-group">
+              <label for="labRole">1. Select Your Role</label>
+              <div class="lab-role-grid" id="labRoleButtons">
+                <button type="button" class="lab-role-btn active" data-lab-role="owner">Business Owner</button>
+                <button type="button" class="lab-role-btn" data-lab-role="marketer">Marketer</button>
+                <button type="button" class="lab-role-btn" data-lab-role="online">Online Retailer</button>
+                <button type="button" class="lab-role-btn" data-lab-role="offline">Offline Retailer</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="labScenario">2. Choose a Business Use Case</label>
+              <select id="labScenario" class="select-input select-dark"></select>
+            </div>
+
+            <div class="field-group">
+              <label for="labBusiness">3. Your Business / Store Type</label>
+              <input type="text" id="labBusiness" class="text-input input-dark" placeholder="e.g., Specialty coffee roaster &amp; café" />
+            </div>
+
+            <div class="field-group">
+              <label for="labAudience">4. Target Customer Segment</label>
+              <input type="text" id="labAudience" class="text-input input-dark" placeholder="e.g., Local remote professionals aged 28–45" />
+            </div>
+
+            <div class="field-group">
+              <label for="labGoal">5. Key Commercial Goal / Constraint</label>
+              <input type="text" id="labGoal" class="text-input input-dark" placeholder="e.g., Increase weekday afternoon ticket size by 20%" />
+            </div>
+          </div>
+
+          <div class="lab-output-panel">
+            <div class="lab-output-header">
+              <div class="lab-mode-tabs" role="tablist" aria-label="Prompt lab view">
+                <button type="button" class="lab-mode-tab active" role="tab" aria-selected="true" data-lab-view="prompt">
+                  Live Structured Prompt
+                </button>
+                <button type="button" class="lab-mode-tab" role="tab" aria-selected="false" data-lab-view="sample">
+                  Sample AI Output Preview
+                </button>
+              </div>
+              <button type="button" class="btn btn-sky btn-sm" id="copyLabPromptBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" stroke="currentColor" stroke-width="2"/>
+                  <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                Copy Prompt
+              </button>
+            </div>
+
+            <div class="lab-code-wrap" id="labPromptView">
+              <pre id="labPromptText" class="prompt-pre"></pre>
+              <div class="prompt-anatomy">
+                <span>Prompt Formula:</span>
+                <span class="anatomy-pill">Role Expert</span>
+                <span class="anatomy-pill">Business Context</span>
+                <span class="anatomy-pill">Constraints &amp; KPIs</span>
+                <span class="anatomy-pill">Structured Table Output</span>
+              </div>
+            </div>
+
+            <div class="lab-sample-wrap" id="labSampleView" hidden>
+              <div class="sample-badge">Realistic Example Output From This Prompt</div>
+              <div id="labSampleContent" class="sample-content"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Minute AI Readiness Assessment -->
+    <section class="section section-light" id="quiz">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Personalized Diagnostic</span>
+          <h2>2-Minute AI Business Readiness Assessment</h2>
+          <p class="section-lead">
+            Answer 4 quick questions to benchmark your current AI maturity and unlock a tailored learning roadmap
+            with your exact first 3 lessons.
+          </p>
+        </div>
+
+        <div class="quiz-card" id="quizContainer">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Real-World Case Snapshots -->
+    <section class="section" id="outcomes">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Practical Applications</span>
+          <h2>How Operators Apply AI for Business Every Week</h2>
+          <p class="section-lead">
+            Concrete examples showing how each target audience translates AI education into measurable commercial performance.
+          </p>
+        </div>
+
+        <div class="case-grid">
+          <article class="case-card">
+            <div class="case-top">
+              <span class="role-badge badge-owner">Business Owner</span>
+              <span class="case-stat">11 hrs/wk saved</span>
+            </div>
+            <h3>Automated Weekly Executive Briefings &amp; SOPs</h3>
+            <p>
+              A 14-person service firm owner turned messy weekly sales spreadsheets and meeting transcripts into automated Monday KPI digests and onboarding playbooks—cutting admin review time by 60%.
+            </p>
+            <div class="case-tools">Tools taught: Structured LLM Workflows · Meeting Summarizers · Sheet Copilots</div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-top">
+              <span class="role-badge badge-marketer">Marketer</span>
+              <span class="case-stat">2.8× faster campaigns</span>
+            </div>
+            <h3>Multi-Channel Campaign &amp; Creative Testing Engine</h3>
+            <p>
+              A lean 2-person marketing team built a brand-voice prompt library that turns one customer interview into 12 ad variations, 3 landing page tests, and a 5-part email nurture sequence in under 90 minutes.
+            </p>
+            <div class="case-tools">Tools taught: Brand Voice Systems · Ad Hook Matrices · Attribution Audits</div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-top">
+              <span class="role-badge badge-online">Online Retailer</span>
+              <span class="case-stat">+18% checkout lift</span>
+            </div>
+            <h3>Smart Merchandising, SEO Listings &amp; 24/7 Support</h3>
+            <p>
+              An online home-goods store rewrote 300+ SKU pages for buyer objections, launched an AI sizing/shipping concierge, and deployed personalized abandoned-cart recovery flows without hiring developers.
+            </p>
+            <div class="case-tools">Tools taught: Catalog Optimization · AI Support Agents · Retention Flows</div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-top">
+              <span class="role-badge badge-offline">Offline Retailer</span>
+              <span class="case-stat">-24% dead stock</span>
+            </div>
+            <h3>Local Demand Forecasting &amp; In-Store Foot-Traffic Promos</h3>
+            <p>
+              A 3-location apparel and lifestyle shop combined POS export trends with local weather and holiday calendars to sharpen reorder quantities and run hyper-local SMS/WhatsApp VIP offers during slow afternoons.
+            </p>
+            <div class="case-tools">Tools taught: POS Demand Prompts · Local SEO &amp; Maps AI · VIP Clienteling</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-tint" id="faq">
+      <div class="container faq-container">
+        <div class="section-header center">
+          <span class="section-tag">Common Questions</span>
+          <h2>Everything You Need to Know Before Starting</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner">
+        <div>
+          <span class="eyebrow eyebrow-light">Start Learning Today · 100% Free Starter Kit</span>
+          <h2>Ready to Turn AI Into Your Unfair Business Advantage?</h2>
+          <p>
+            Join business owners, marketers, and online &amp; offline retailers building repeatable AI systems.
+            Unlock your tailored Starter Kit and full interactive syllabus in 30 seconds.
+          </p>
+        </div>
+        <div class="cta-banner-actions">
+          <button type="button" class="btn btn-white btn-lg" data-open-enroll>
+            Unlock Free Starter Kit
+          </button>
+          <a href="#prompt-lab" class="btn btn-outline-light btn-lg">
+            Try Prompt Lab First
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="2" width="20" height="20" rx="6" fill="#1D5BFF" />
+              <path d="M7.5 16L11.8 7.5L16.2 16M9.3 13.2H14.4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="17.5" cy="7.2" r="1.5" fill="#7DD3FC" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>AI for Business</strong>
+            <small>Executive &amp; Retail Academy</small>
+          </span>
+        </a>
+        <p>
+          Practical, no-code AI education engineered to help business owners, marketers, online retailers,
+          and physical store operators drive measurable commercial performance.
+        </p>
+      </div>
+
+      <div>
+        <h4>Learning Tracks</h4>
+        <ul>
+          <li><a href="#tracks" data-jump-role="owner">Business Owners</a></li>
+          <li><a href="#tracks" data-jump-role="marketer">Marketers</a></li>
+          <li><a href="#tracks" data-jump-role="online">Online Retailers</a></li>
+          <li><a href="#tracks" data-jump-role="offline">Offline Retailers</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Interactive Tools</h4>
+        <ul>
+          <li><a href="#curriculum">12 Mini-Lessons</a></li>
+          <li><a href="#calculator">AI ROI Calculator</a></li>
+          <li><a href="#prompt-lab">Prompt Playbook Lab</a></li>
+          <li><a href="#quiz">Readiness Quiz</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Get Started</h4>
+        <p class="footer-note">
+          Progress and quiz results are saved locally in your browser so you can learn at your own pace.
+        </p>
+        <button type="button" class="btn btn-primary btn-sm" data-open-enroll>
+          Get Free Starter Kit
+        </button>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footerYear">2026</span> AI for Business Academy. Built for educational empowerment.</p>
+      <p>Blue Edition · Zero-Code Commercial AI Curriculum</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Lesson Modal -->
+  <div class="modal-backdrop" id="lessonModal" hidden role="dialog" aria-modal="true" aria-labelledby="lessonModalTitle">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <div class="modal-badges" id="lessonModalBadges"></div>
+          <h3 id="lessonModalTitle">Lesson Title</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="lessonModal" aria-label="Close lesson">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body" id="lessonModalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-close-modal="lessonModal">Close</button>
+        <button type="button" class="btn btn-primary" id="lessonCompleteToggleBtn">Mark Lesson Complete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Enrollment / Free Starter Kit Modal -->
+  <div class="modal-backdrop" id="enrollModal" hidden role="dialog" aria-modal="true" aria-labelledby="enrollModalTitle">
+    <div class="modal-dialog modal-md">
+      <div class="modal-header">
+        <div>
+          <span class="section-tag">Free Educational Resource</span>
+          <h3 id="enrollModalTitle">Unlock Your AI for Business Starter Kit</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="enrollModal" aria-label="Close enrollment dialog">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body" id="enrollModalBody">
+        <form id="enrollForm" novalidate>
+          <p class="modal-intro">
+            Tell us your role so we can customize your 30-day study plan, top prompt templates, and recommended lessons.
+          </p>
+          <div class="field-group">
+            <label for="enrollName">Full Name</label>
+            <input type="text" id="enrollName" class="text-input" placeholder="Alex Morgan" required />
+          </div>
+          <div class="field-group">
+            <label for="enrollEmail">Work Email</label>
+            <input type="email" id="enrollEmail" class="text-input" placeholder="alex@yourbusiness.com" required />
+          </div>
+          <div class="field-group">
+            <label for="enrollRole">I am primarily a...</label>
+            <select id="enrollRole" class="select-input">
+              <option value="owner">Business Owner / Founder</option>
+              <option value="marketer">Marketer / Growth Lead</option>
+              <option value="online">Online Retailer / E-Commerce Seller</option>
+              <option value="offline">Offline Retailer / Physical Store Owner</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="enrollGoal">Biggest 90-Day Priority</label>
+            <input type="text" id="enrollGoal" class="text-input" placeholder="e.g., Save 10 hrs/week or grow repeat customer sales" />
+          </div>
+          <p class="form-error" id="enrollError" hidden></p>
+          <button type="submit" class="btn btn-primary btn-block">Generate My Personalized Starter Kit</button>
+          <p class="form-footnote">Instant access inside this web app—saved locally in your browser (no spam, demo capture).</p>
+        </form>
+
+        <div id="enrollSuccess" hidden>
+          <div class="success-banner">
+            <div class="success-icon" aria-hidden="true">✓</div>
+            <h4 id="enrollSuccessHeading">Your Starter Kit Is Ready!</h4>
+            <p id="enrollSuccessSub"></p>
+          </div>
+          <div class="kit-preview" id="enrollKitPreview"></div>
+          <div class="success-actions">
+            <button type="button" class="btn btn-primary" id="enrollJumpCurriculum">Start Recommended Track</button>
+            <button type="button" class="btn btn-secondary" data-close-modal="enrollModal">Continue Exploring</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
